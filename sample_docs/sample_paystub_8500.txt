@@ -1,0 +1,11 @@
+ACME TECH SOLUTIONS LLC - DETAILED PAY STUB
+===========================================
+Employee: Jane Doe
+Pay Period: 2026-06-01 to 2026-06-30
+Hourly Rate: N/A (Salaried Exempt)
+Regular Hours worked: 160.00
+Gross Pay earnings: $8,500.00
+Federal Tax Withholding: $1,250.00
+FICA / State Tax: $650.00
+Net Pay Amount: $6,600.00
+YTD Gross earnings: $51,000.00

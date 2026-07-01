@@ -1,0 +1,10 @@
+LOAN APPLICATION & UNDERWRITING INTAKE FORM
+===========================================
+Borrower Name: Jane Doe
+Social Security Number: XXX-XX-6789
+Employment Status: Full-Time Salaried
+Employer Name: Acme Tech Solutions LLC
+Requested Loan Amount: $125,000.00 USD
+Loan Purpose: Debt Consolidation / Home Improvements
+Proposed Term: 36 Months Fixed
+Submission Date: 2026-06-30

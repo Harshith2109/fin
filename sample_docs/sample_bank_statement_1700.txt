@@ -1,0 +1,14 @@
+FIRST NATIONAL BANK - MONTHLY FINANCIAL SUMMARY
+===============================================
+Account Holder: Jane Doe
+Statement Period: June 2026
+Beginning Balance: $14,250.45
+Total Deposits: $8,500.00
+Total Withdrawals: $7,120.00
+Ending Balance: $15,630.45
+----
+RECURRING MONTHLY DEBT SERVICE:
+Mortgage Payment: $1,200.00
+Auto Loan Payment: $350.00
+Credit Card Minimum Payment: $150.00
+Existing Monthly Debt: $1,700.00
