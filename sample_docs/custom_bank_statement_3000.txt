@@ -1,0 +1,12 @@
+TRUST UNION BANK - DEPOSIT ACCOUNT STATEMENT
+===============================================
+Account Holder: Sarah Jenkins
+Statement Period: June 2026
+Beginning Balance: $32,150.00
+Ending Balance: $38,500.00
+----
+RECURRING MONTHLY DEBT SERVICE:
+Mortgage Payment: $2,100.00
+Auto Loan Payment: $600.00
+Credit Card Minimum Payment: $300.00
+Existing Monthly Debt: $3,000.00

@@ -1,0 +1,11 @@
+APEX GLOBAL CONSULTING - DETAILED PAY STUB
+===========================================
+Employee: Sarah Jenkins
+Pay Period: 2026-06-01 to 2026-06-30
+Hourly Rate: N/A
+Regular Hours worked: 160.00
+Gross Pay earnings: $12,000.00
+Federal Tax Withholding: $2,100.00
+FICA / State Tax: $950.00
+Net Pay Amount: $8,950.00
+YTD Gross earnings: $72,000.00

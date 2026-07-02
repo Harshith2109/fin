@@ -1,0 +1,10 @@
+LOAN APPLICATION & UNDERWRITING INTAKE FORM
+===========================================
+Borrower Name: Sarah Jenkins
+Social Security Number: XXX-XX-4455
+Employment Status: Full-Time Salaried
+Employer Name: Apex Global Consulting
+Requested Loan Amount: $200,000.00 USD
+Loan Purpose: Business Expansion
+Proposed Term: 60 Months Fixed
+Submission Date: 2026-07-01
